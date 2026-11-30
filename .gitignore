@@ -1,0 +1,16 @@
+# Fichiers compilés (Qt Creator les recrée à chaque compilation)
+build/
+build-*/
+*.exe
+*.o
+*.obj
+
+# Réglages personnels de Qt Creator
+.qtcreator/
+CMakeLists.txt.user*
+*.autosave
+
+# Divers
+.vs/
+.vscode/
+Thumbs.db
